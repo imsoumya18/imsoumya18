@@ -52,10 +52,10 @@
 <img src="https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=Linux&logoColor=black"  alt="Linux"  height="30px">
 
  ## 👨‍💻 Coding Profiles:
- [<img align="left" src="https://img.shields.io/badge/LeetCode-FFA116.svg?style=for-the-badge&logo=LeetCode&logoColor=white"  alt="LeetCode"  height="30px">](https://leetcode.com/imsoumya18)
- [<img align="left" src="https://img.shields.io/badge/CodeChef-5B4638.svg?style=for-the-badge&logo=CodeChef&logoColor=white"  alt="CodeChef"  height="30px">](https://www.codechef.com/users/rowan_atkinson)
+ [<img align="left" src="https://img.shields.io/badge/LeetCode-FFA116.svg?style=for-the-badge&logo=LeetCode&logoColor=white"  alt="LeetCode"  height="30px">](https://leetcode.com/u/imsoumya18)
+ [<img align="left" src="https://img.shields.io/badge/CodeChef-5B4638.svg?style=for-the-badge&logo=CodeChef&logoColor=white"  alt="CodeChef"  height="30px">](https://www.codechef.com/users/imsoumya18)
  [<img align="left" src="https://img.shields.io/badge/Codeforces-1F8ACB.svg?style=for-the-badge&logo=Codeforces&logoColor=white"  alt="Codeforces"  height="30px">](https://codeforces.com/profile/imsoumya18)
- [<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46.svg?style=for-the-badge&logo=GeeksforGeeks&logoColor=white"  alt="GeeksForGeeks"  height="30px">](https://auth.geeksforgeeks.org/user/imsoumya18)
+ [<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46.svg?style=for-the-badge&logo=GeeksforGeeks&logoColor=white"  alt="GeeksForGeeks"  height="30px">](https://www.geeksforgeeks.org/user/imsoumya18)
  
 ## 🚀 Open Source Contributions
 
