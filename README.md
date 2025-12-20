@@ -18,6 +18,8 @@
  [<img align="left" src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"  alt="Facebook"  height="30px">](https://facebook.com/imsoumya18)
  [<img align="left" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"  alt="Instagram"  height="30px">](https://instagram.com/b_soumya4)
 
+<br><br>
+
 ## 💻 Tech Stack:
 ### AI/ML, Data Science
 <img align="left" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"  alt="Python"  height="30px">
