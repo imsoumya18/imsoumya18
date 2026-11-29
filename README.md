@@ -16,59 +16,17 @@
 
 <img src="assets/theme/s1-bootlog.svg" width="100%" alt="0x01 Boot log"/>
 
-<img src="assets/theme/bootlog.svg" width="100%" alt="Career: IIEST Shibpur (B.Tech CST, 2019) → Unify AI (ML Engineer, 2023) → EBIW (GenAI Developer, 2024) → MOURI Tech (GenAI Consultant, 2024) → Qualcomm (ML Engineer, 2025–now)"/>
+<img src="assets/theme/bootlog.svg" width="100%" alt="Career, latest first: Qualcomm (ML Engineer, 2025–now) · MOURI Tech (GenAI Consultant, 2024–25) · EBIW (GenAI Developer, 2024) · Unify AI (ML Engineer, 2023–24)"/>
 
 <br/>
 
 <img src="assets/theme/s2-isa.svg" width="100%" alt="0x02 Instruction set"/>
 
-<img src="https://img.shields.io/badge/%E2%9D%AF%20LANG-F0A23B?style=for-the-badge" alt="LANG"/>
-<img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=F0A23B" alt="Python"/>
-<img src="https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&logo=cplusplus&logoColor=F0A23B" alt="C++"/>
-<img src="https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c&logoColor=F0A23B" alt="C"/>
-<img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=F0A23B" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=mysql&logoColor=F0A23B" alt="SQL"/>
-<img src="https://img.shields.io/badge/Swift-161B22?style=for-the-badge&logo=swift&logoColor=F0A23B" alt="Swift"/>
-
-<img src="https://img.shields.io/badge/%E2%9D%AF%20ML%20CORE-F0A23B?style=for-the-badge" alt="ML CORE"/>
-<img src="https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=F0A23B" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/TensorFlow-161B22?style=for-the-badge&logo=tensorflow&logoColor=F0A23B" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/scikit--learn-161B22?style=for-the-badge&logo=scikitlearn&logoColor=F0A23B" alt="scikit-learn"/>
-<img src="https://img.shields.io/badge/ONNX-161B22?style=for-the-badge&logo=onnx&logoColor=F0A23B" alt="ONNX"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-161B22?style=for-the-badge&logo=huggingface&logoColor=F0A23B" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=F0A23B" alt="NumPy"/>
-<img src="https://img.shields.io/badge/pandas-161B22?style=for-the-badge&logo=pandas&logoColor=F0A23B" alt="pandas"/>
-<img src="https://img.shields.io/badge/SciPy-161B22?style=for-the-badge&logo=scipy&logoColor=F0A23B" alt="SciPy"/>
-
-<img src="https://img.shields.io/badge/%E2%9D%AF%20GENAI-F0A23B?style=for-the-badge" alt="GENAI"/>
-<img src="assets/badges/openai.svg" alt="OpenAI"/>
-<img src="https://img.shields.io/badge/LangChain-161B22?style=for-the-badge&logo=langchain&logoColor=F0A23B" alt="LangChain"/>
-<img src="https://img.shields.io/badge/Ollama-161B22?style=for-the-badge&logo=ollama&logoColor=F0A23B" alt="Ollama"/>
-<img src="https://img.shields.io/badge/MCP-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=F0A23B" alt="MCP"/>
-<img src="https://img.shields.io/badge/Claude%20Code-161B22?style=for-the-badge&logo=claude&logoColor=F0A23B" alt="Claude Code"/>
-<img src="https://img.shields.io/badge/Gemini-161B22?style=for-the-badge&logo=googlegemini&logoColor=F0A23B" alt="Gemini"/>
-<img src="https://img.shields.io/badge/Gradio-161B22?style=for-the-badge&logo=gradio&logoColor=F0A23B" alt="Gradio"/>
-<img src="https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=F0A23B" alt="Streamlit"/>
-
-<img src="https://img.shields.io/badge/%E2%9D%AF%20BACKEND-F0A23B?style=for-the-badge" alt="BACKEND"/>
-<img src="https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=F0A23B" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=F0A23B" alt="React"/>
-<img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=F0A23B" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=F0A23B" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/ChromaDB-161B22?style=for-the-badge" alt="ChromaDB"/>
-<img src="https://img.shields.io/badge/LanceDB-161B22?style=for-the-badge" alt="LanceDB"/>
-<img src="https://img.shields.io/badge/FAISS-161B22?style=for-the-badge&logo=meta&logoColor=F0A23B" alt="FAISS"/>
-
-<img src="https://img.shields.io/badge/%E2%9D%AF%20MLOPS-F0A23B?style=for-the-badge" alt="MLOPS"/>
-<img src="assets/badges/azure.svg" alt="Azure"/>
-<img src="assets/badges/aws.svg" alt="AWS"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-161B22?style=for-the-badge&logo=googlecloud&logoColor=F0A23B" alt="Google Cloud"/>
-<img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=F0A23B" alt="Docker"/>
-<img src="https://img.shields.io/badge/Kubernetes-161B22?style=for-the-badge&logo=kubernetes&logoColor=F0A23B" alt="Kubernetes"/>
-<img src="https://img.shields.io/badge/Helm-161B22?style=for-the-badge&logo=helm&logoColor=F0A23B" alt="Helm"/>
-<img src="https://img.shields.io/badge/Jenkins-161B22?style=for-the-badge&logo=jenkins&logoColor=F0A23B" alt="Jenkins"/>
-<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F0A23B" alt="Git"/>
-<img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=F0A23B" alt="Linux"/>
+<p align="left"><img src="https://img.shields.io/badge/%E2%9D%AF%20LANG-F0A23B?style=for-the-badge" alt="LANG"/> <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=F0A23B" alt="Python"/> <img src="https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&logo=cplusplus&logoColor=F0A23B" alt="C++"/> <img src="https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c&logoColor=F0A23B" alt="C"/> <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=F0A23B" alt="TypeScript"/> <img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=mysql&logoColor=F0A23B" alt="SQL"/> <img src="https://img.shields.io/badge/Swift-161B22?style=for-the-badge&logo=swift&logoColor=F0A23B" alt="Swift"/></p>
+<p align="left"><img src="https://img.shields.io/badge/%E2%9D%AF%20ML%20CORE-F0A23B?style=for-the-badge" alt="ML CORE"/> <img src="https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=F0A23B" alt="PyTorch"/> <img src="https://img.shields.io/badge/TensorFlow-161B22?style=for-the-badge&logo=tensorflow&logoColor=F0A23B" alt="TensorFlow"/> <img src="https://img.shields.io/badge/scikit--learn-161B22?style=for-the-badge&logo=scikitlearn&logoColor=F0A23B" alt="scikit-learn"/> <img src="https://img.shields.io/badge/ONNX-161B22?style=for-the-badge&logo=onnx&logoColor=F0A23B" alt="ONNX"/> <img src="https://img.shields.io/badge/Hugging%20Face-161B22?style=for-the-badge&logo=huggingface&logoColor=F0A23B" alt="Hugging Face"/> <img src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=F0A23B" alt="NumPy"/> <img src="https://img.shields.io/badge/pandas-161B22?style=for-the-badge&logo=pandas&logoColor=F0A23B" alt="pandas"/> <img src="https://img.shields.io/badge/SciPy-161B22?style=for-the-badge&logo=scipy&logoColor=F0A23B" alt="SciPy"/></p>
+<p align="left"><img src="https://img.shields.io/badge/%E2%9D%AF%20GENAI-F0A23B?style=for-the-badge" alt="GENAI"/> <img src="assets/badges/openai.svg" alt="OpenAI"/> <img src="https://img.shields.io/badge/LangChain-161B22?style=for-the-badge&logo=langchain&logoColor=F0A23B" alt="LangChain"/> <img src="https://img.shields.io/badge/Ollama-161B22?style=for-the-badge&logo=ollama&logoColor=F0A23B" alt="Ollama"/> <img src="https://img.shields.io/badge/MCP-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=F0A23B" alt="MCP"/> <img src="https://img.shields.io/badge/Claude%20Code-161B22?style=for-the-badge&logo=claude&logoColor=F0A23B" alt="Claude Code"/> <img src="https://img.shields.io/badge/Gemini-161B22?style=for-the-badge&logo=googlegemini&logoColor=F0A23B" alt="Gemini"/> <img src="https://img.shields.io/badge/Gradio-161B22?style=for-the-badge&logo=gradio&logoColor=F0A23B" alt="Gradio"/> <img src="https://img.shields.io/badge/Streamlit-161B22?style=for-the-badge&logo=streamlit&logoColor=F0A23B" alt="Streamlit"/></p>
+<p align="left"><img src="https://img.shields.io/badge/%E2%9D%AF%20BACKEND-F0A23B?style=for-the-badge" alt="BACKEND"/> <img src="https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=F0A23B" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=F0A23B" alt="React"/> <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=F0A23B" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=F0A23B" alt="MongoDB"/> <img src="https://img.shields.io/badge/ChromaDB-161B22?style=for-the-badge" alt="ChromaDB"/> <img src="https://img.shields.io/badge/LanceDB-161B22?style=for-the-badge" alt="LanceDB"/> <img src="https://img.shields.io/badge/FAISS-161B22?style=for-the-badge&logo=meta&logoColor=F0A23B" alt="FAISS"/></p>
+<p align="left"><img src="https://img.shields.io/badge/%E2%9D%AF%20MLOPS-F0A23B?style=for-the-badge" alt="MLOPS"/> <img src="assets/badges/azure.svg" alt="Azure"/> <img src="assets/badges/aws.svg" alt="AWS"/> <img src="https://img.shields.io/badge/Google%20Cloud-161B22?style=for-the-badge&logo=googlecloud&logoColor=F0A23B" alt="Google Cloud"/> <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=F0A23B" alt="Docker"/> <img src="https://img.shields.io/badge/Kubernetes-161B22?style=for-the-badge&logo=kubernetes&logoColor=F0A23B" alt="Kubernetes"/> <img src="https://img.shields.io/badge/Helm-161B22?style=for-the-badge&logo=helm&logoColor=F0A23B" alt="Helm"/> <img src="https://img.shields.io/badge/Jenkins-161B22?style=for-the-badge&logo=jenkins&logoColor=F0A23B" alt="Jenkins"/> <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F0A23B" alt="Git"/> <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=F0A23B" alt="Linux"/></p>
 
 <br/>
 

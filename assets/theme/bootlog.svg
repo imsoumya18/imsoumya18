@@ -1,30 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="302" viewBox="0 0 1200 302" role="img" aria-label="Career timeline">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268" role="img" aria-label="Career timeline">
 <style>
   .ln { animation:in .35s ease-out both; }
   @keyframes in { from { opacity:0; transform:translateX(-8px); } to { opacity:1; transform:none; } }
-  .cur { animation:in .2s both 3.35s, blink 1s steps(1) infinite 3.35s; }
+  .cur { animation:in .2s both 2.80s, blink 1s steps(1) infinite 2.80s; }
   @keyframes blink { 50% { opacity:0; } }
 </style>
-<rect x=".75" y=".75" width="1198.5" height="300.5" rx="14" fill="#0d1117" stroke="#263040" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="1198.5" height="266.5" rx="14" fill="#0d1117" stroke="#263040" stroke-width="1.5"/>
 <path d="M.75 44 H1199.25" stroke="#263040" stroke-width="1.5"/>
 <circle cx="26" cy="22" r="6" fill="#ff5f57"/><circle cx="46" cy="22" r="6" fill="#febc2e"/><circle cx="66" cy="22" r="6" fill="#28c840"/>
 <text x="600" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#7d8590">soumyadeep@sb-01: ~</text>
-<text x="34" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#3fb950">❯</tspan><tspan fill="#e6edf3" dx="10">dmesg --career | tail</tspan></text>
+<text x="34" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#3fb950">❯</tspan><tspan fill="#e6edf3" dx="10">dmesg --career --reverse</tspan></text>
 <g class="ln" style="animation-delay:0.60s">
-  <text x="34" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#7d8590">[2019.07]</tspan><tspan fill="#f0a23b" font-weight="700" dx="12">IIEST Shibpur</tspan><tspan fill="#3d4756"> ...</tspan><tspan fill="#e6edf3" dx="8">B.Tech, Computer Science &amp; Technology</tspan></text>
-  <text x="1166" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700"><tspan fill="#7d8590">[</tspan><tspan fill="#3fb950"> OK </tspan><tspan fill="#7d8590">]</tspan></text>
+  <text x="34" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#7d8590">[2025.06]</tspan><tspan fill="#f0a23b" font-weight="700" dx="12">Qualcomm</tspan><tspan fill="#3d4756"> ........</tspan><tspan fill="#e6edf3" dx="8">ML Engineer · 800+ on-device models, onboarding 2 wks → &lt;1 hr</tspan></text>
+  <text x="1166" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700"><tspan fill="#7d8590">[</tspan><tspan fill="#39d0ff"> RUN</tspan><tspan fill="#7d8590">]</tspan></text>
 </g><g class="ln" style="animation-delay:1.15s">
-  <text x="34" y="126" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#7d8590">[2023.08]</tspan><tspan fill="#f0a23b" font-weight="700" dx="12">Unify AI</tspan><tspan fill="#3d4756"> ........</tspan><tspan fill="#e6edf3" dx="8">ML Engineer · cross-framework tensor ops for Ivy (14k★)</tspan></text>
+  <text x="34" y="126" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#7d8590">[2024.06]</tspan><tspan fill="#f0a23b" font-weight="700" dx="12">MOURI Tech</tspan><tspan fill="#3d4756"> ......</tspan><tspan fill="#e6edf3" dx="8">GenAI Consultant · LLM resume scoring, agentic Text-to-SQL</tspan></text>
   <text x="1166" y="126" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700"><tspan fill="#7d8590">[</tspan><tspan fill="#3fb950"> OK </tspan><tspan fill="#7d8590">]</tspan></text>
 </g><g class="ln" style="animation-delay:1.70s">
   <text x="34" y="160" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#7d8590">[2024.03]</tspan><tspan fill="#f0a23b" font-weight="700" dx="12">EBIW</tspan><tspan fill="#3d4756"> ............</tspan><tspan fill="#e6edf3" dx="8">GenAI Developer · legal-document RAG on Azure Functions</tspan></text>
   <text x="1166" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700"><tspan fill="#7d8590">[</tspan><tspan fill="#3fb950"> OK </tspan><tspan fill="#7d8590">]</tspan></text>
 </g><g class="ln" style="animation-delay:2.25s">
-  <text x="34" y="194" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#7d8590">[2024.06]</tspan><tspan fill="#f0a23b" font-weight="700" dx="12">MOURI Tech</tspan><tspan fill="#3d4756"> ......</tspan><tspan fill="#e6edf3" dx="8">GenAI Consultant · LLM resume scoring, agentic Text-to-SQL</tspan></text>
+  <text x="34" y="194" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#7d8590">[2023.08]</tspan><tspan fill="#f0a23b" font-weight="700" dx="12">Unify AI</tspan><tspan fill="#3d4756"> ........</tspan><tspan fill="#e6edf3" dx="8">ML Engineer · cross-framework tensor ops for Ivy (14k★)</tspan></text>
   <text x="1166" y="194" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700"><tspan fill="#7d8590">[</tspan><tspan fill="#3fb950"> OK </tspan><tspan fill="#7d8590">]</tspan></text>
-</g><g class="ln" style="animation-delay:2.80s">
-  <text x="34" y="228" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#7d8590">[2025.06]</tspan><tspan fill="#f0a23b" font-weight="700" dx="12">Qualcomm</tspan><tspan fill="#3d4756"> ........</tspan><tspan fill="#e6edf3" dx="8">ML Engineer · 800+ on-device models, onboarding 2 wks → &lt;1 hr</tspan></text>
-  <text x="1166" y="228" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700"><tspan fill="#7d8590">[</tspan><tspan fill="#39d0ff"> RUN</tspan><tspan fill="#7d8590">]</tspan></text>
 </g>
-<text x="34" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#3fb950">❯</tspan><tspan class="cur" fill="#f0a23b" dx="10">█</tspan></text>
+<text x="34" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#3fb950">❯</tspan><tspan class="cur" fill="#f0a23b" dx="10">█</tspan></text>
 </svg>
