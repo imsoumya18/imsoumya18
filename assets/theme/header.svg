@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Soumyadeep Biswas, Machine Learning Engineer at Qualcomm">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1c2430"/></pattern>
+  <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#39d0ff" stop-opacity=".16"/><stop offset="1" stop-color="#39d0ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151c26"/><stop offset="1" stop-color="#0f141b"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="frame"><rect width="1200" height="420" rx="18"/></clipPath>
+</defs>
+<style>
+  .tr  { fill:none; stroke:#263040; stroke-width:2; }
+  .sig { fill:none; stroke-width:2.4; stroke-linecap:round; stroke-dasharray:26 900; stroke-dashoffset:926; animation:flow 3s linear infinite; filter:url(#glow); }
+  @keyframes flow { to { stroke-dashoffset:0; } }
+  .tag { font:600 20px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill:#e6edf3; opacity:0; animation:cycle 15s infinite; }
+  @keyframes cycle { 0%{opacity:0;transform:translateY(6px)} 3%,17%{opacity:1;transform:none} 20%,100%{opacity:0} }
+  .led { animation:blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity:.25; } }
+  .scan { animation:scan 4s ease-in-out infinite; }
+  @keyframes scan { 0%{transform:translateY(0)} 50%{transform:translateY(226px)} 100%{transform:translateY(0)} }
+  .cursor { animation:blink 1s steps(1) infinite; }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="420" fill="#0d1117"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+  <ellipse cx="600.0" cy="210.0" rx="520" ry="230" fill="url(#halo)"/>
+  <path d="M360.0 81 V59 L342.0 41 H320.0 V0" class="tr"/>
+<path d="M360.0 339 V361 L342.0 379 H320.0 V420" class="tr"/>
+<path d="M433.8 81 V45 L415.8 27 H387.8 V0" class="tr"/>
+<path d="M433.8 339 V375 L415.8 393 H387.8 V420" class="tr"/>
+<path d="M507.7 81 V31 L489.7 13 H455.7 V0" class="tr"/>
+<path d="M507.7 339 V389 L489.7 407 H455.7 V420" class="tr"/>
+<path d="M581.5 81 V59 L563.5 41 H523.5 V0" class="tr"/>
+<path d="M581.5 339 V361 L563.5 379 H523.5 V420" class="tr"/>
+<path d="M618.5 81 V45 L636.5 27 H682.5 V0" class="tr"/>
+<path d="M618.5 339 V375 L636.5 393 H682.5 V420" class="tr"/>
+<path d="M692.3 81 V31 L710.3 13 H762.3 V0" class="tr"/>
+<path d="M692.3 339 V389 L710.3 407 H762.3 V420" class="tr"/>
+<path d="M766.2 81 V59 L784.2 41 H842.2 V0" class="tr"/>
+<path d="M766.2 339 V361 L784.2 379 H842.2 V420" class="tr"/>
+<path d="M840.0 81 V45 L858.0 27 H922.0 V0" class="tr"/>
+<path d="M840.0 339 V375 L858.0 393 H922.0 V420" class="tr"/>
+<path d="M316 125.0 H286 L246 70.0 H0" class="tr"/>
+<path d="M884 125.0 H914 L954 180.0 H1200" class="tr"/>
+<path d="M316 159.0 H268 L228 126.0 H0" class="tr"/>
+<path d="M884 159.0 H932 L972 192.0 H1200" class="tr"/>
+<path d="M316 193.0 H250 L210 182.0 H0" class="tr"/>
+<path d="M884 193.0 H950 L990 204.0 H1200" class="tr"/>
+<path d="M316 227.0 H286 L246 238.0 H0" class="tr"/>
+<path d="M884 227.0 H914 L954 216.0 H1200" class="tr"/>
+<path d="M316 261.0 H268 L228 294.0 H0" class="tr"/>
+<path d="M884 261.0 H932 L972 228.0 H1200" class="tr"/>
+<path d="M316 295.0 H250 L210 350.0 H0" class="tr"/>
+<path d="M884 295.0 H950 L990 240.0 H1200" class="tr"/>
+  <circle cx="360.0" cy="81" r="2.2" fill="#263040"/><circle cx="360.0" cy="339" r="2.2" fill="#263040"/><circle cx="433.8" cy="81" r="2.2" fill="#263040"/><circle cx="433.8" cy="339" r="2.2" fill="#263040"/><circle cx="507.7" cy="81" r="2.2" fill="#263040"/><circle cx="507.7" cy="339" r="2.2" fill="#263040"/><circle cx="581.5" cy="81" r="2.2" fill="#263040"/><circle cx="581.5" cy="339" r="2.2" fill="#263040"/><circle cx="618.5" cy="81" r="2.2" fill="#263040"/><circle cx="618.5" cy="339" r="2.2" fill="#263040"/><circle cx="692.3" cy="81" r="2.2" fill="#263040"/><circle cx="692.3" cy="339" r="2.2" fill="#263040"/><circle cx="766.2" cy="81" r="2.2" fill="#263040"/><circle cx="766.2" cy="339" r="2.2" fill="#263040"/><circle cx="840.0" cy="81" r="2.2" fill="#263040"/><circle cx="840.0" cy="339" r="2.2" fill="#263040"/><circle cx="316" cy="125.0" r="2.2" fill="#263040"/><circle cx="884" cy="125.0" r="2.2" fill="#263040"/><circle cx="316" cy="159.0" r="2.2" fill="#263040"/><circle cx="884" cy="159.0" r="2.2" fill="#263040"/><circle cx="316" cy="193.0" r="2.2" fill="#263040"/><circle cx="884" cy="193.0" r="2.2" fill="#263040"/><circle cx="316" cy="227.0" r="2.2" fill="#263040"/><circle cx="884" cy="227.0" r="2.2" fill="#263040"/><circle cx="316" cy="261.0" r="2.2" fill="#263040"/><circle cx="884" cy="261.0" r="2.2" fill="#263040"/><circle cx="316" cy="295.0" r="2.2" fill="#263040"/><circle cx="884" cy="295.0" r="2.2" fill="#263040"/>
+  <path d="M360.0 81 V59 L342.0 41 H320.0 V0" class="sig" style="animation-delay:-0.00s;stroke:#f0a23b"/>
+<path d="M360.0 339 V361 L342.0 379 H320.0 V420" class="sig" style="animation-delay:-0.37s;stroke:#39d0ff"/>
+<path d="M433.8 81 V45 L415.8 27 H387.8 V0" class="sig" style="animation-delay:-0.74s;stroke:#39d0ff"/>
+<path d="M433.8 339 V375 L415.8 393 H387.8 V420" class="sig" style="animation-delay:-1.11s;stroke:#f0a23b"/>
+<path d="M507.7 81 V31 L489.7 13 H455.7 V0" class="sig" style="animation-delay:-1.48s;stroke:#39d0ff"/>
+<path d="M507.7 339 V389 L489.7 407 H455.7 V420" class="sig" style="animation-delay:-1.85s;stroke:#39d0ff"/>
+<path d="M581.5 81 V59 L563.5 41 H523.5 V0" class="sig" style="animation-delay:-2.22s;stroke:#f0a23b"/>
+<path d="M581.5 339 V361 L563.5 379 H523.5 V420" class="sig" style="animation-delay:-2.59s;stroke:#39d0ff"/>
+<path d="M618.5 81 V45 L636.5 27 H682.5 V0" class="sig" style="animation-delay:-2.96s;stroke:#39d0ff"/>
+<path d="M618.5 339 V375 L636.5 393 H682.5 V420" class="sig" style="animation-delay:-0.33s;stroke:#f0a23b"/>
+<path d="M692.3 81 V31 L710.3 13 H762.3 V0" class="sig" style="animation-delay:-0.70s;stroke:#39d0ff"/>
+<path d="M692.3 339 V389 L710.3 407 H762.3 V420" class="sig" style="animation-delay:-1.07s;stroke:#39d0ff"/>
+<path d="M766.2 81 V59 L784.2 41 H842.2 V0" class="sig" style="animation-delay:-1.44s;stroke:#f0a23b"/>
+<path d="M766.2 339 V361 L784.2 379 H842.2 V420" class="sig" style="animation-delay:-1.81s;stroke:#39d0ff"/>
+<path d="M840.0 81 V45 L858.0 27 H922.0 V0" class="sig" style="animation-delay:-2.18s;stroke:#39d0ff"/>
+<path d="M840.0 339 V375 L858.0 393 H922.0 V420" class="sig" style="animation-delay:-2.55s;stroke:#f0a23b"/>
+<path d="M316 125.0 H286 L246 70.0 H0" class="sig" style="animation-delay:-2.92s;stroke:#39d0ff"/>
+<path d="M884 125.0 H914 L954 180.0 H1200" class="sig" style="animation-delay:-0.29s;stroke:#39d0ff"/>
+<path d="M316 159.0 H268 L228 126.0 H0" class="sig" style="animation-delay:-0.66s;stroke:#f0a23b"/>
+<path d="M884 159.0 H932 L972 192.0 H1200" class="sig" style="animation-delay:-1.03s;stroke:#39d0ff"/>
+<path d="M316 193.0 H250 L210 182.0 H0" class="sig" style="animation-delay:-1.40s;stroke:#39d0ff"/>
+<path d="M884 193.0 H950 L990 204.0 H1200" class="sig" style="animation-delay:-1.77s;stroke:#f0a23b"/>
+<path d="M316 227.0 H286 L246 238.0 H0" class="sig" style="animation-delay:-2.14s;stroke:#39d0ff"/>
+<path d="M884 227.0 H914 L954 216.0 H1200" class="sig" style="animation-delay:-2.51s;stroke:#39d0ff"/>
+<path d="M316 261.0 H268 L228 294.0 H0" class="sig" style="animation-delay:-2.88s;stroke:#f0a23b"/>
+<path d="M884 261.0 H932 L972 228.0 H1200" class="sig" style="animation-delay:-0.25s;stroke:#39d0ff"/>
+<path d="M316 295.0 H250 L210 350.0 H0" class="sig" style="animation-delay:-0.62s;stroke:#39d0ff"/>
+<path d="M884 295.0 H950 L990 240.0 H1200" class="sig" style="animation-delay:-0.99s;stroke:#f0a23b"/>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="418.5" rx="18" fill="none" stroke="#263040" stroke-width="1.5"/>
+
+<!-- chip -->
+<rect x="356.0" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="356.0" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="392.9" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="392.9" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="429.8" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="429.8" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="466.8" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="466.8" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="503.7" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="503.7" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="540.6" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="540.6" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="577.5" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="577.5" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="614.5" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="614.5" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="651.4" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="651.4" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="688.3" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="688.3" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="725.2" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="725.2" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="762.2" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="762.2" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="799.1" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="799.1" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="836.0" y="81" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="836.0" y="325" width="8" height="14" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="316" y="121.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="870" y="121.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="316" y="155.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="870" y="155.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="316" y="189.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="870" y="189.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="316" y="223.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="870" y="223.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="316" y="257.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="870" y="257.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="316" y="291.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/><rect x="870" y="291.0" width="14" height="8" rx="1.5" fill="#f0a23b" opacity=".85"/>
+<rect x="330" y="95" width="540" height="230" rx="14" fill="url(#die)" stroke="#f0a23b" stroke-width="2"/>
+<rect x="340" y="105" width="520" height="210" rx="8" fill="none" stroke="#263040" stroke-dasharray="3 5"/>
+<g clip-path="none"><rect class="scan" x="332" y="97" width="536" height="2" fill="#39d0ff" opacity=".18"/></g>
+<circle cx="356" cy="121" r="6" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<text x="370" y="126" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#7d8590" letter-spacing="2">SB-01 · NEURAL ENGINEER</text>
+<circle class="led" cx="780" cy="121" r="5" fill="#3fb950"/>
+<text x="792" y="126" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#3fb950" letter-spacing="2">ONLINE</text>
+<text x="370" y="187" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#e6edf3" letter-spacing="1">Soumyadeep Biswas</text>
+<text x="370" y="221" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#7d8590">Machine Learning Engineer <tspan fill="#f0a23b" font-weight="700">@ Qualcomm</tspan></text>
+<text x="370" y="263" class="tag" style="animation-delay:0s;opacity:1"><tspan fill="#7d8590">focus</tspan><tspan fill="#f0a23b"> = </tspan>"on-device AI"</text>
+<text x="370" y="263" class="tag" style="animation-delay:3s"><tspan fill="#7d8590">focus</tspan><tspan fill="#f0a23b"> = </tspan>"multimodal RAG"</text>
+<text x="370" y="263" class="tag" style="animation-delay:6s"><tspan fill="#7d8590">focus</tspan><tspan fill="#f0a23b"> = </tspan>"LLM agents"</text>
+<text x="370" y="263" class="tag" style="animation-delay:9s"><tspan fill="#7d8590">focus</tspan><tspan fill="#f0a23b"> = </tspan>"speech ML"</text>
+<text x="370" y="263" class="tag" style="animation-delay:12s"><tspan fill="#7d8590">focus</tspan><tspan fill="#f0a23b"> = </tspan>"MLOps at scale"</text>
+<text x="370" y="300" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8590" letter-spacing="1.5">PKG: IIEST-SHIBPUR · B.TECH CST · REV 2026</text>
+
+<text x="24" y="400" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8590" letter-spacing="2">github.com/imsoumya18</text>
+<text x="1176" y="400" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8590" letter-spacing="2">SHIPPING ML TO THE EDGE</text>
+</svg>
