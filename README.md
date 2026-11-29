@@ -1,76 +1,117 @@
-<img src='assets/linkedIn_banner.png'>
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24c6dc&text=Soumyadeep%20Biswas&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=ML%20Engineer%20%40%20Qualcomm%20%C2%B7%20Hyderabad%2C%20India&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
 
 <div align="center">
-    <img src="https://komarev.com/ghpvc/?username=imsoumya18&label=Profile%20views&color=0e75b6&style=flat" alt="view count"  height="25px"/>
+
+<a href="https://github.com/imsoumya18">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=24C6DC&center=true&vCenter=true&width=620&lines=Building+ML+systems+that+ship;Multimodal+%C2%B7+LLMs+%C2%B7+Speech+%C2%B7+Vision;Running+open+models+fully+on-device;Currently+hacking+on+Frameseek+%F0%9F%8E%AC" alt="Typing SVG"/>
+</a>
+
+<br/>
+
+<a href="https://linkedin.com/in/imsoumya18"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:soumyadeep184@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://instagram.com/b_soumya4"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://huggingface.co/imsoumya18"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+<a href="https://drive.google.com/drive/folders/13TK5rRevTDf68PE0dT3lXg0O_8U1gcjA?usp=drive_link"><img src="https://img.shields.io/badge/Résumé-302B63?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=imsoumya18&label=profile%20views&color=24c6dc&style=flat-square" alt="profile views"/>
+
 </div>
 
-<h3 align="center">A Passionate ML Engineer from India</h3>
+---
+
+## 🧠 About me
+
+```python
+class Soumyadeep:
+    role     = "ML Engineer @ Qualcomm"
+    based_in = "Hyderabad, India 🇮🇳"
+    focus    = ["Multimodal ML", "LLMs & RAG", "Speech / Audio", "On-device inference"]
+    building = "Frameseek — ask anything about a YouTube video, said or only shown"
+    off_duty = ["📷 Sony shooter", "🏃 running", "🧩 DSA grind", "📈 algo trading"]
+
+    def motto(self):
+        return "Ship it, measure it, make it smaller."
+```
+
+## 🛠️ Tech stack
 
 <div align="center">
-    <a href="https://drive.google.com/drive/folders/13TK5rRevTDf68PE0dT3lXg0O_8U1gcjA?usp=drive_link" target="_blank">
-        <img src="https://img.shields.io/badge/Download%20CV-8A2BE2" alt="Download CV" width="200px">
-    </a>
+
+**AI / ML & Data**<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda&theme=dark" alt="ML"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
+<img src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white" alt="SciPy"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+
+**LLMs & Apps**<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" alt="Gradio"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+
+**Languages, Web & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=cpp,js,swift,react,tailwind,html,css,aws,gcp,vercel,docker,linux,git&theme=dark&perline=13" alt="Stack"/>
+
 </div>
 
-## 🌐 Socials:
- [<img align="left" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"  alt="LinkedIn"  height="30px">](https://linkedin.com/in/imsoumya18)
- [<img align="left" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"  alt="Gmail"  height="30px">](mailto:soumyadeep184@gmail.com)
- [<img align="left" src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"  alt="Facebook"  height="30px">](https://facebook.com/imsoumya18)
- [<img align="left" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"  alt="Instagram"  height="30px">](https://instagram.com/b_soumya4)
+## 🚀 Featured projects
 
-<br><br>
+<div align="center">
 
-## 💻 Tech Stack:
-### AI/ML, Data Science
-<img align="left" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"  alt="Python"  height="30px">
-<img align="left" src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"  alt="Pandas"  height="30px">
-<img align="left" src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"  alt="NumPy"  height="30px">
-<img align="left" src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white"  alt="SciPy"  height="30px">
-<img align="left" src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white"  alt="TensorFlow"  height="30px">
-<img align="left" src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white"  alt="PyTorch"  height="30px">
-<img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"  alt="SciKit-Learn"  height="30px">
+<a href="https://github.com/imsoumya18/frameseek"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=frameseek&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=24c6dc&icon_color=24c6dc&description_lines_count=3" width="49%"/></a>
+<a href="https://github.com/imsoumya18/audio_deepfake_detector"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=audio_deepfake_detector&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=24c6dc&icon_color=24c6dc&description_lines_count=3" width="49%"/></a>
+<a href="https://github.com/imsoumya18/upsc_bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=upsc_bot&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=24c6dc&icon_color=24c6dc&description_lines_count=3" width="49%"/></a>
+<a href="https://github.com/imsoumya18/claude-usage-bar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=claude-usage-bar&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=24c6dc&icon_color=24c6dc&description_lines_count=3" width="49%"/></a>
+<a href="https://github.com/imsoumya18/E-commerce_FAQ"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=E-commerce_FAQ&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=24c6dc&icon_color=24c6dc&description_lines_count=3" width="49%"/></a>
+<a href="https://github.com/imsoumya18/offcard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=offcard&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=24c6dc&icon_color=24c6dc&description_lines_count=3" width="49%"/></a>
 
-### LLM
-<img align="left" src="https://img.shields.io/badge/LangChain-1C3C3C.svg?style=for-the-badge&logo=LangChain&logoColor=white"  alt="LangChain"  height="30px">
-<img align="left" src="https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge&logo=OpenAI&logoColor=white"  alt="OpenAI"  height="30px">
-<img align="left" src="https://img.shields.io/badge/Google%20Gemini-8E75B2.svg?style=for-the-badge&logo=Google-Gemini&logoColor=white"  alt="Gemini"  height="30px">
-<img align="left" src="https://img.shields.io/badge/ChromaDB-red.svg"  alt="ChromaDB"  height="30px">
-<img align="left" src="https://img.shields.io/badge/FAISS-blue.svg"  alt="FAISS"  height="30px">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B.svg?style=for-the-badge&logo=Streamlit&logoColor=white"  alt="Streamlit"  height="30px">
+</div>
 
-### Web
-<img align="left" src="https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge&logo=HTML5&logoColor=white"  alt="HTML"  height="30px">
-<img align="left" src="https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge&logo=CSS3&logoColor=white"  alt="CSS"  height="30px">
-<img align="left" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black"  alt="JavaScript"  height="30px">
-<img align="left" src="https://img.shields.io/badge/React-61DAFB.svg?style=for-the-badge&logo=React&logoColor=black"  alt="React JS"  height="30px">
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4.svg?style=for-the-badge&logo=Tailwind-CSS&logoColor=white"  alt="Tailwind CSS"  height="30px">
+## 🌱 Open source
 
-### Cloud
-<img align="left" src="https://img.shields.io/badge/Amazon%20Web%20Services-232F3E.svg?style=for-the-badge&logo=Amazon-Web-Services&logoColor=white"  alt="AWS"  height="30px">
-<img align="left" src="https://img.shields.io/badge/Heroku-430098.svg?style=for-the-badge&logo=Heroku&logoColor=white"  alt="Heroku"  height="30px">
-<img align="left" src="https://img.shields.io/badge/Google%20Cloud-4285F4.svg?style=for-the-badge&logo=Google-Cloud&logoColor=white"  alt="Google Cloud"  height="30px">
-<img align="left" src="https://img.shields.io/badge/Vercel-000000.svg?style=for-the-badge&logo=Vercel&logoColor=white"  alt="Vercel"  height="30px">
-<img src="https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=Linux&logoColor=black"  alt="Linux"  height="30px">
+| Project | ⭐ | Contributions |
+| :-- | :-: | :-- |
+| [**ivy-llc/ivy**](https://github.com/ivy-llc/ivy) — unified ML framework | ![stars](https://img.shields.io/github/stars/ivy-llc/ivy?style=flat-square&color=24c6dc&label=) | [#26761](https://github.com/ivy-llc/ivy/pull/26761) · [#26394](https://github.com/ivy-llc/ivy/pull/26394) · [#25991](https://github.com/ivy-llc/ivy/pull/25991) |
+| [**duckduckgo/duckduckgo-privacy-extension**](https://github.com/duckduckgo/duckduckgo-privacy-extension) | ![stars](https://img.shields.io/github/stars/duckduckgo/duckduckgo-privacy-extension?style=flat-square&color=24c6dc&label=) | [#2171](https://github.com/duckduckgo/duckduckgo-privacy-extension/pull/2171) |
+| [**madhur/leetcode-format-chrome-extension**](https://github.com/madhur/leetcode-format-chrome-extension) | ![stars](https://img.shields.io/github/stars/madhur/leetcode-format-chrome-extension?style=flat-square&color=24c6dc&label=) | [#18](https://github.com/madhur/leetcode-format-chrome-extension/pull/18) |
 
- ## 👨‍💻 Coding Profiles:
- [<img align="left" src="https://img.shields.io/badge/LeetCode-FFA116.svg?style=for-the-badge&logo=LeetCode&logoColor=white"  alt="LeetCode"  height="30px">](https://leetcode.com/u/imsoumya18)
- [<img align="left" src="https://img.shields.io/badge/CodeChef-5B4638.svg?style=for-the-badge&logo=CodeChef&logoColor=white"  alt="CodeChef"  height="30px">](https://www.codechef.com/users/imsoumya18)
- [<img align="left" src="https://img.shields.io/badge/Codeforces-1F8ACB.svg?style=for-the-badge&logo=Codeforces&logoColor=white"  alt="Codeforces"  height="30px">](https://codeforces.com/profile/imsoumya18)
- [<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46.svg?style=for-the-badge&logo=GeeksforGeeks&logoColor=white"  alt="GeeksForGeeks"  height="30px">](https://www.geeksforgeeks.org/user/imsoumya18)
- 
-## 🚀 Open Source Contributions
+## 🧩 Competitive programming
 
-| 🎁 Repo | ⭐ Stars | 📚 Forks | ✨ PR |
-| --- | --- | --- | --- |
-| [ivy-llc/ivy](https://github.com/ivy-llc/ivy) | ![GitHub Repo stars](https://img.shields.io/github/stars/ivy-llc/ivy?style=flat) | ![GitHub forks](https://img.shields.io/github/forks/ivy-llc/ivy?style=flat) | [#26761](https://github.com/ivy-llc/ivy/pull/26761) <br> [#26394](https://github.com/ivy-llc/ivy/pull/26394) <br> [#25991](https://github.com/ivy-llc/ivy/pull/25991) |
-| [duckduckgo/duckduckgo-privacy-extension](https://github.com/duckduckgo/duckduckgo-privacy-extension) | ![GitHub Repo stars](https://img.shields.io/github/stars/duckduckgo/duckduckgo-privacy-extension?style=flat) | ![GitHub forks](https://img.shields.io/github/forks/duckduckgo/duckduckgo-privacy-extension?style=flat) | [#2171](https://github.com/duckduckgo/duckduckgo-privacy-extension/pull/2171) |
-| [madhur/leetcode-format-chrome-extension](https://github.com/madhur/leetcode-format-chrome-extension) | ![GitHub Repo stars](https://img.shields.io/github/stars/madhur/leetcode-format-chrome-extension?style=flat) | ![GitHub forks](https://img.shields.io/github/forks/madhur/leetcode-format-chrome-extension?style=flat) | [#18](https://github.com/madhur/leetcode-format-chrome-extension/pull/18) |
+<div align="center">
 
-## 📊 GitHub Stats:
-|![Stats](https://github-readme-stats.vercel.app/api?username=imsoumya18&theme=tokyonight&include_all_commits=true&show_icons=true&hide_border=false&count_private=true)|[![Streak](https://github-readme-streak-stats.herokuapp.com?user=imsoumya18&theme=tokyonight)](https://git.io/streak-stats)|
-|--|--|
-|<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imsoumya18&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" width="100%" height="100%">|![Contributions](https://github-contributor-stats.vercel.app/api?username=imsoumya18&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)|
-| [![imsoumya18's GitHub Topics Over Time](https://stats.quine.sh/imsoumya18/topics-over-time?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=imsoumya18) | [![imsoumya18's GitHub Languages Over Time](https://stats.quine.sh/imsoumya18/languages-over-time?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=imsoumya18) |
-| [![imsoumya18's GitHub Dependencies](https://stats.quine.sh/imsoumya18/dependencies?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=imsoumya18) |  |
+<a href="https://leetcode.com/u/imsoumya18"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://codeforces.com/profile/imsoumya18"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+<a href="https://www.codechef.com/users/imsoumya18"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
+<a href="https://www.geeksforgeeks.org/user/imsoumya18"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
 
-[![imsoumya18's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=imsoumya18&bg_color=1a1b27&color=38bdae&line=70a5fd&point=a8005a&area=true&hide_border=false)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<br/><br/>
+
+<a href="https://leetcode.com/u/imsoumya18"><img src="https://leetcard.jacoblin.cool/imsoumya18?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12" alt="LeetCode stats"/></a>
+
+</div>
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=imsoumya18&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=24c6dc&icon_color=24c6dc&rank_icon=github" height="170" alt="stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imsoumya18&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=24c6dc" height="170" alt="top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=imsoumya18&theme=tokyonight&hide_border=true&background=0d1117&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" alt="streak"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imsoumya18/imsoumya18/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imsoumya18/imsoumya18/output/snake.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/output/snake.svg" width="100%"/>
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:24c6dc,50:302b63,100:0f0c29&section=footer" width="100%" alt="footer"/>
