@@ -49,6 +49,7 @@
 
 | Repository | ⭐ | Merged PRs |
 | :-- | :-: | :-- |
+| [**abhigyanpatwari/GitNexus**](https://github.com/abhigyanpatwari/GitNexus) | ![stars](https://img.shields.io/github/stars/abhigyanpatwari/GitNexus?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#4292`](https://github.com/abhigyanpatwari/GitNexus/pull/4292) [`#4290`](https://github.com/abhigyanpatwari/GitNexus/pull/4290) [`#4288`](https://github.com/abhigyanpatwari/GitNexus/pull/4288) [`#4284`](https://github.com/abhigyanpatwari/GitNexus/pull/4284) |
 | [**ivy-llc/ivy**](https://github.com/ivy-llc/ivy) | ![stars](https://img.shields.io/github/stars/ivy-llc/ivy?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#26761`](https://github.com/ivy-llc/ivy/pull/26761) [`#26394`](https://github.com/ivy-llc/ivy/pull/26394) [`#25991`](https://github.com/ivy-llc/ivy/pull/25991) |
 | [**duckduckgo/duckduckgo-privacy-extension**](https://github.com/duckduckgo/duckduckgo-privacy-extension) | ![stars](https://img.shields.io/github/stars/duckduckgo/duckduckgo-privacy-extension?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#2171`](https://github.com/duckduckgo/duckduckgo-privacy-extension/pull/2171) |
 | [**madhur/leetcode-format-chrome-extension**](https://github.com/madhur/leetcode-format-chrome-extension) | ![stars](https://img.shields.io/github/stars/madhur/leetcode-format-chrome-extension?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#18`](https://github.com/madhur/leetcode-format-chrome-extension/pull/18) |
@@ -75,13 +76,7 @@
 <a href="https://www.codechef.com/users/imsoumya18"><img src="https://img.shields.io/badge/CodeChef-161B22?style=for-the-badge&logo=codechef&logoColor=39D0FF" alt="CodeChef"/></a>
 <a href="https://www.geeksforgeeks.org/user/imsoumya18"><img src="https://img.shields.io/badge/GeeksforGeeks-161B22?style=for-the-badge&logo=geeksforgeeks&logoColor=39D0FF" alt="GeeksforGeeks"/></a>
 
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imsoumya18/imsoumya18/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imsoumya18/imsoumya18/output/snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/output/snake.svg" width="100%"/>
-</picture>
+<br/>
 
 <img src="assets/theme/footer.svg" width="100%" alt="EOF"/>
 
