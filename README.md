@@ -34,12 +34,12 @@
 
 <div align="center">
 
-<a href="https://github.com/imsoumya18/frameseek"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=frameseek&bg_color=0d1117&title_color=f0a23b&icon_color=39d0ff&text_color=c9d1d9&border_color=263040&description_lines_count=3" width="49%" alt="frameseek"/></a>
-<a href="https://github.com/imsoumya18/audio_deepfake_detector"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=audio_deepfake_detector&bg_color=0d1117&title_color=f0a23b&icon_color=39d0ff&text_color=c9d1d9&border_color=263040&description_lines_count=3" width="49%" alt="audio_deepfake_detector"/></a>
-<a href="https://github.com/imsoumya18/upsc_bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=upsc_bot&bg_color=0d1117&title_color=f0a23b&icon_color=39d0ff&text_color=c9d1d9&border_color=263040&description_lines_count=3" width="49%" alt="upsc_bot"/></a>
-<a href="https://github.com/imsoumya18/claude-usage-bar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=claude-usage-bar&bg_color=0d1117&title_color=f0a23b&icon_color=39d0ff&text_color=c9d1d9&border_color=263040&description_lines_count=3" width="49%" alt="claude-usage-bar"/></a>
-<a href="https://github.com/imsoumya18/E-commerce_FAQ"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=E-commerce_FAQ&bg_color=0d1117&title_color=f0a23b&icon_color=39d0ff&text_color=c9d1d9&border_color=263040&description_lines_count=3" width="49%" alt="E-commerce_FAQ"/></a>
-<a href="https://github.com/imsoumya18/offcard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=imsoumya18&repo=offcard&bg_color=0d1117&title_color=f0a23b&icon_color=39d0ff&text_color=c9d1d9&border_color=263040&description_lines_count=3" width="49%" alt="offcard"/></a>
+<a href="https://github.com/imsoumya18/frameseek"><img src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/cards/pin-frameseek.svg" width="49%" alt="frameseek"/></a>
+<a href="https://github.com/imsoumya18/audio_deepfake_detector"><img src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/cards/pin-audio_deepfake_detector.svg" width="49%" alt="audio_deepfake_detector"/></a>
+<a href="https://github.com/imsoumya18/upsc_bot"><img src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/cards/pin-upsc_bot.svg" width="49%" alt="upsc_bot"/></a>
+<a href="https://github.com/imsoumya18/claude-usage-bar"><img src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/cards/pin-claude-usage-bar.svg" width="49%" alt="claude-usage-bar"/></a>
+<a href="https://github.com/imsoumya18/E-commerce_FAQ"><img src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/cards/pin-E-commerce_FAQ.svg" width="49%" alt="E-commerce_FAQ"/></a>
+<a href="https://github.com/imsoumya18/offcard"><img src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/cards/pin-offcard.svg" width="49%" alt="offcard"/></a>
 
 </div>
 
@@ -49,7 +49,7 @@
 
 | Repository | ⭐ | Merged PRs |
 | :-- | :-: | :-- |
-| [**abhigyanpatwari/GitNexus**](https://github.com/abhigyanpatwari/GitNexus) | ![stars](https://img.shields.io/github/stars/abhigyanpatwari/GitNexus?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#4292`](https://github.com/abhigyanpatwari/GitNexus/pull/4292) [`#4290`](https://github.com/abhigyanpatwari/GitNexus/pull/4290) [`#4288`](https://github.com/abhigyanpatwari/GitNexus/pull/4288) [`#4284`](https://github.com/abhigyanpatwari/GitNexus/pull/4284) |
+| [**abhigyanpatwari/GitNexus**](https://github.com/abhigyanpatwari/GitNexus) | ![stars](https://img.shields.io/github/stars/abhigyanpatwari/GitNexus?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#4379`](https://github.com/abhigyanpatwari/GitNexus/pull/4379) [`#4364`](https://github.com/abhigyanpatwari/GitNexus/pull/4364) [`#4362`](https://github.com/abhigyanpatwari/GitNexus/pull/4362) [`#4292`](https://github.com/abhigyanpatwari/GitNexus/pull/4292) [`#4290`](https://github.com/abhigyanpatwari/GitNexus/pull/4290) [`#4288`](https://github.com/abhigyanpatwari/GitNexus/pull/4288) [`#4284`](https://github.com/abhigyanpatwari/GitNexus/pull/4284) |
 | [**ivy-llc/ivy**](https://github.com/ivy-llc/ivy) | ![stars](https://img.shields.io/github/stars/ivy-llc/ivy?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#26761`](https://github.com/ivy-llc/ivy/pull/26761) [`#26394`](https://github.com/ivy-llc/ivy/pull/26394) [`#25991`](https://github.com/ivy-llc/ivy/pull/25991) |
 | [**duckduckgo/duckduckgo-privacy-extension**](https://github.com/duckduckgo/duckduckgo-privacy-extension) | ![stars](https://img.shields.io/github/stars/duckduckgo/duckduckgo-privacy-extension?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#2171`](https://github.com/duckduckgo/duckduckgo-privacy-extension/pull/2171) |
 | [**madhur/leetcode-format-chrome-extension**](https://github.com/madhur/leetcode-format-chrome-extension) | ![stars](https://img.shields.io/github/stars/madhur/leetcode-format-chrome-extension?style=flat-square&color=F0A23B&labelColor=161B22&label=) | [`#18`](https://github.com/madhur/leetcode-format-chrome-extension/pull/18) |
@@ -60,7 +60,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=imsoumya18&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0d1117&title_color=f0a23b&icon_color=39d0ff&text_color=c9d1d9&border_color=263040" width="49%" alt="GitHub stats"/>
+<img src="https://raw.githubusercontent.com/imsoumya18/imsoumya18/cards/stats.svg" width="49%" alt="GitHub stats"/>
 <img src="https://streak-stats.demolab.com?user=imsoumya18&background=0d1117&border=263040&stroke=263040&ring=f0a23b&fire=39d0ff&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=f0a23b&sideLabels=7d8590&dates=7d8590" width="49%" alt="streak"/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=imsoumya18&theme=github_dark" width="98.5%" alt="profile details"/>
