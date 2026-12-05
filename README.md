@@ -8,7 +8,7 @@
 <a href="https://instagram.com/b_soumya4"><img src="assets/badges/link-instagram.svg" alt="Instagram"/></a>
 <a href="https://drive.google.com/drive/folders/13TK5rRevTDf68PE0dT3lXg0O_8U1gcjA?usp=drive_link"><img src="assets/badges/link-r-sum.svg" alt="Résumé"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=imsoumya18&label=VISITORS&color=F0A23B&style=for-the-badge&labelColor=161B22" alt="profile views"/>
+<img src="https://komarev.com/ghpvc/?username=imsoumya18&label=VISITORS&color=34D399&style=for-the-badge&labelColor=161B22" alt="profile views"/>
 
 </div>
 

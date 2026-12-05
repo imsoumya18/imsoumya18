@@ -23,8 +23,8 @@ PINS = ["frameseek", "audio_deepfake_detector", "upsc_bot", "claude-usage-bar", 
 IST = timezone(timedelta(hours=5, minutes=30))
 
 BG, PANEL, LINE, EMPTY = "#0d1117", "#11161e", "#263040", "#161b22"
-CU, CY, TX, MU, BODY, RED = "#f0a23b", "#39d0ff", "#e6edf3", "#7d8590", "#c9d1d9", "#f85149"
-HEAT = [EMPTY, "#3d2a10", "#7a5216", "#c07d22", CU]  # copper ramp, none → most
+CU, CY, TX, MU, BODY, RED = "#34d399", "#39d0ff", "#e6edf3", "#7d8590", "#c9d1d9", "#f85149"
+HEAT = [EMPTY, "#0f2e24", "#145c44", "#1f9a6e", CU]  # copper ramp, none → most
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()

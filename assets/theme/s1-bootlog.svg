@@ -5,11 +5,11 @@
   .led { animation:blink 2s ease-in-out infinite; }
   @keyframes blink { 50% { opacity:.3; } }
 </style>
-<rect x="2" y="14" width="64" height="36" rx="6" fill="#11161e" stroke="#f0a23b" stroke-width="1.5"/>
-<text x="34" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#f0a23b">0x01</text>
+<rect x="2" y="14" width="64" height="36" rx="6" fill="#11161e" stroke="#34d399" stroke-width="1.5"/>
+<text x="34" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#34d399">0x01</text>
 <text x="84" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700" fill="#e6edf3" letter-spacing="2">BOOT LOG</text>
 <path d="M249 32 H940 l12 -12 H1186" fill="none" stroke="#263040" stroke-width="2"/>
 <path d="M249 32 H940 l12 -12 H1186" class="sig"/>
-<circle class="led" cx="1190" cy="20" r="4" fill="#f0a23b"/>
+<circle class="led" cx="1190" cy="20" r="4" fill="#34d399"/>
 <text x="1186" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8590" letter-spacing="1.5">// career, latest first</text>
 </svg>
