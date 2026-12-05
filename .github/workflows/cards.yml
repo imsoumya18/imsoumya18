@@ -23,6 +23,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Commit the refreshed open-source table
+        run: |
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh upstream commits table" README.md
+            git push
+          fi
+
       - name: Publish to the cards branch
         uses: crazy-max/ghaction-github-pages@v4
         with:

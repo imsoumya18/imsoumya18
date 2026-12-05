@@ -9,6 +9,7 @@ import json
 import os
 import sys
 import textwrap
+import urllib.error
 import urllib.request
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
@@ -16,8 +17,8 @@ from xml.sax.saxutils import escape
 
 USER = "imsoumya18"
 LEETCODE_USER = "imsoumya18"
-UPSTREAM = ["abhigyanpatwari/GitNexus", "ivy-llc/ivy", "duckduckgo/duckduckgo-privacy-extension",
-            "madhur/leetcode-format-chrome-extension"]
+README = "README.md"
+SHOW_COMMITS = 8  # newest landed commits listed per repo; the rest go behind a "+N more" link
 PINS = ["frameseek", "audio_deepfake_detector", "upsc_bot", "claude-usage-bar", "E-commerce_FAQ", "offcard"]
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -180,15 +181,12 @@ def fetch_github():
                 break
             cursor = h["pageInfo"]["endCursor"]
 
-    upstream = gql('query($q:String!){ search(query:$q, type:ISSUE){ issueCount } }',
-                   q=f"author:{USER} is:pr is:merged -user:{USER}")["search"]["issueCount"]
-
     return {
         "metrics": [
             ("STARS EARNED", sum(r["stargazerCount"] for r in repos)),
             ("COMMITS", commits),
             ("PULL REQUESTS", u["pullRequests"]["totalCount"]),
-            ("UPSTREAM MERGES", upstream),
+            ("UPSTREAM COMMITS", None),  # filled in from fetch_upstream()
             ("CONTRIBUTED TO", u["repositoriesContributedTo"]["totalCount"]),
             ("REPOSITORIES", u["repositories"]["totalCount"]),
         ],
@@ -197,6 +195,72 @@ def fetch_github():
         "repo_langs": [(k, colors.get(k), v) for k, v in repo_langs.most_common(5)],
         "hours": [hours.get(h, 0) for h in range(24)],
     }
+
+
+def rest(path):
+    req = urllib.request.Request(f"https://api.github.com/{path}",
+                                 headers={"Authorization": f"bearer {TOKEN}", "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.load(r)
+
+
+def fetch_upstream():
+    """Commits authored by USER that landed on the default branch of other people's repos.
+
+    Counting landed commits instead of merged PRs also catches work a maintainer
+    cherry-picked or rebased in and then closed the PR, which GitHub shows as "closed".
+    Repos are found from every PR USER has opened elsewhere, open or closed.
+    """
+    names, page = set(), 1
+    while True:
+        res = rest(f"search/issues?q=author:{USER}+is:pr+-user:{USER}&per_page=100&page={page}")
+        names |= {i["repository_url"].split("/repos/")[1] for i in res["items"]}
+        if len(res["items"]) < 100:
+            break
+        page += 1
+    repos = {}
+    for name in names:
+        try:
+            info = rest(f"repos/{name}")
+            commits = rest(f"repos/{info['full_name']}/commits?author={USER}&sha={info['default_branch']}&per_page=100")
+        except urllib.error.HTTPError:
+            continue  # deleted or private repo
+        if commits and info["owner"]["login"].lower() != USER.lower():
+            repos[info["full_name"]] = {
+                "stars": info["stargazers_count"],
+                "commits": [(c["sha"], c["commit"]["author"]["date"][:10], c["commit"]["message"].split("\n")[0])
+                            for c in commits],
+            }
+    return dict(sorted(repos.items(), key=lambda kv: kv[1]["commits"][0][1], reverse=True))
+
+
+def upstream_md(repos):
+    rows = ["| Repository | ⭐ | Commits landed on the default branch |", "| :-- | :-: | :-- |"]
+    raw = f"https://raw.githubusercontent.com/{USER}/{USER}/cards"
+    for name, r in repos.items():
+        links = " ".join(
+            f'[`{sha[:7]}`](https://github.com/{name}/commit/{sha} "{msg.replace(chr(34), chr(39))[:100]}")'
+            for sha, _, msg in r["commits"][:SHOW_COMMITS])
+        extra = len(r["commits"]) - SHOW_COMMITS
+        if extra > 0:
+            links += f" [+{extra} more](https://github.com/{name}/commits?author={USER})"
+        rows.append(f'| [**{name}**](https://github.com/{name}) | '
+                    f'<img src="{raw}/stars-{name.replace("/", "__")}.svg" alt="{short(r["stars"])} stars"/> | {links} |')
+    return "\n".join(rows)
+
+
+def update_readme(repos):
+    """Rewrite the table between the UPSTREAM markers in README.md, if the file is here."""
+    if not os.path.exists(README):
+        return
+    text = open(README).read()
+    start, end = "<!-- UPSTREAM:START -->", "<!-- UPSTREAM:END -->"
+    if start not in text or end not in text:
+        return
+    head, rest_ = text.split(start, 1)
+    _, tail = rest_.split(end, 1)
+    with open(README, "w") as f:
+        f.write(f"{head}{start}\n{upstream_md(repos)}\n{end}{tail}")
 
 
 def fetch_repo(name):
@@ -391,10 +455,8 @@ def pin_svg(r):
 </svg>'''
 
 
-def star_svg(full_name):
-    owner, name = full_name.split("/")
-    n = short(gql('query($o:String!,$n:String!){ repository(owner:$o,name:$n){ stargazerCount } }',
-                  o=owner, n=name)["repository"]["stargazerCount"])
+def star_svg(stars):
+    n = short(stars)
     w = 30 + len(n) * 8
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="20" viewBox="0 0 {w} 20" role="img" aria-label="{n} stars">'
             f'<rect x=".5" y=".5" width="{w - 1}" height="19" rx="4" fill="{EMPTY}" stroke="{LINE}"/>'
@@ -406,7 +468,8 @@ def main():
         raise SystemExit("Set GITHUB_TOKEN or GH_TOKEN.")
     out = sys.argv[1] if len(sys.argv) > 1 else "dist"
     os.makedirs(out, exist_ok=True)
-    gh, lc = fetch_github(), fetch_leetcode()
+    gh, lc, up = fetch_github(), fetch_leetcode(), fetch_upstream()
+    gh["metrics"] = [(k, sum(len(r["commits"]) for r in up.values()) if v is None else v) for k, v in gh["metrics"]]
     cards = {
         "stats.svg": stats_svg(gh["metrics"]),
         "streak.svg": streak_svg(gh["days"]),
@@ -416,12 +479,13 @@ def main():
         "hours.svg": hours_svg(gh["hours"]),
         "leetcode.svg": leetcode_svg(lc),
         **{f"pin-{n}.svg": pin_svg(fetch_repo(n)) for n in PINS},
-        **{f"stars-{r.replace('/', '__')}.svg": star_svg(r) for r in UPSTREAM},
+        **{f"stars-{name.replace('/', '__')}.svg": star_svg(r["stars"]) for name, r in up.items()},
     }
     for name, svg in cards.items():
         with open(os.path.join(out, name), "w") as f:
             f.write(svg)
-    print(f"wrote {len(cards)} cards to {out}")
+    update_readme(up)
+    print(f"wrote {len(cards)} cards to {out}; {len(up)} upstream repos")
 
 
 if __name__ == "__main__":
