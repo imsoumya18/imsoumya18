@@ -18,7 +18,7 @@ from xml.sax.saxutils import escape
 USER = "imsoumya18"
 LEETCODE_USER = "imsoumya18"
 README = "README.md"
-SHOW_COMMITS = 8  # newest landed commits listed per repo; the rest go behind a "+N more" link
+SHOW_COMMITS = 8  # newest merged PRs / landed commits listed per repo; the rest go behind a "+N more" link
 PINS = ["frameseek", "audio_deepfake_detector", "upsc_bot", "claude-usage-bar", "E-commerce_FAQ", "offcard"]
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -186,7 +186,7 @@ def fetch_github():
             ("STARS EARNED", sum(r["stargazerCount"] for r in repos)),
             ("COMMITS", commits),
             ("PULL REQUESTS", u["pullRequests"]["totalCount"]),
-            ("UPSTREAM COMMITS", None),  # filled in from fetch_upstream()
+            ("UPSTREAM LANDED", None),  # filled in from fetch_upstream()
             ("CONTRIBUTED TO", u["repositoriesContributedTo"]["totalCount"]),
             ("REPOSITORIES", u["repositories"]["totalCount"]),
         ],
@@ -205,45 +205,68 @@ def rest(path):
 
 
 def fetch_upstream():
-    """Commits authored by USER that landed on the default branch of other people's repos.
+    """USER's contributions that landed in other people's repos, one list per repo.
 
-    Counting landed commits instead of merged PRs also catches work a maintainer
-    cherry-picked or rebased in and then closed the PR, which GitHub shows as "closed".
+    Merged PRs are listed as PRs. A commit authored by USER on the default branch is
+    listed on its own only when no merged PR of USER's covers it: that is work a
+    maintainer cherry-picked or rebased in and then closed the PR (shown as "closed").
     Repos are found from every PR USER has opened elsewhere, open or closed.
     """
-    names, page = set(), 1
+    items, page = [], 1
     while True:
         res = rest(f"search/issues?q=author:{USER}+is:pr+-user:{USER}&per_page=100&page={page}")
-        names |= {i["repository_url"].split("/repos/")[1] for i in res["items"]}
+        items += res["items"]
         if len(res["items"]) < 100:
             break
         page += 1
-    repos = {}
-    for name in names:
+
+    canon, repos = {}, {}
+    for name in {i["repository_url"].split("/repos/")[1] for i in items}:
         try:
             info = rest(f"repos/{name}")
-            commits = rest(f"repos/{info['full_name']}/commits?author={USER}&sha={info['default_branch']}&per_page=100")
         except urllib.error.HTTPError:
             continue  # deleted or private repo
-        if commits and info["owner"]["login"].lower() != USER.lower():
-            repos[info["full_name"]] = {
-                "stars": info["stargazers_count"],
-                "commits": [(c["sha"], c["commit"]["author"]["date"][:10], c["commit"]["message"].split("\n")[0])
-                            for c in commits],
-            }
-    return dict(sorted(repos.items(), key=lambda kv: kv[1]["commits"][0][1], reverse=True))
+        if info["owner"]["login"].lower() != USER.lower():
+            canon[name] = info
+
+    for i in items:
+        info = canon.get(i["repository_url"].split("/repos/")[1])
+        merged = (i.get("pull_request") or {}).get("merged_at")
+        if info and merged:
+            r = repos.setdefault(info["full_name"], {"stars": info["stargazers_count"], "items": []})
+            r["items"].append({"kind": "pr", "label": f"#{i['number']}", "url": i["html_url"],
+                               "date": merged[:10], "title": i["title"]})
+
+    for info in canon.values():
+        name = info["full_name"]
+        try:
+            commits = rest(f"repos/{name}/commits?author={USER}&sha={info['default_branch']}&per_page=100")
+        except urllib.error.HTTPError:
+            continue
+        for c in commits:
+            prs = rest(f"repos/{name}/commits/{c['sha']}/pulls")
+            if any(p["user"]["login"].lower() == USER.lower() and p.get("merged_at") for p in prs):
+                continue  # already listed as a merged PR
+            r = repos.setdefault(name, {"stars": info["stargazers_count"], "items": []})
+            r["items"].append({"kind": "commit", "label": c["sha"][:7], "url": c["html_url"],
+                               "date": c["commit"]["author"]["date"][:10],
+                               "title": c["commit"]["message"].split("\n")[0] + " (landed as a commit; PR closed)"})
+
+    for r in repos.values():
+        r["items"].sort(key=lambda x: x["date"], reverse=True)
+    return dict(sorted(repos.items(), key=lambda kv: kv[1]["items"][0]["date"], reverse=True))
 
 
 def upstream_md(repos):
-    rows = ["| Repository | ⭐ | Commits landed on the default branch |", "| :-- | :-: | :-- |"]
+    rows = ["| Repository | ⭐ | Merged PRs · landed commits |", "| :-- | :-: | :-- |"]
     raw = f"https://raw.githubusercontent.com/{USER}/{USER}/cards"
     for name, r in repos.items():
         links = " ".join(
-            f'[`{sha[:7]}`](https://github.com/{name}/commit/{sha} "{msg.replace(chr(34), chr(39))[:100]}")'
-            for sha, _, msg in r["commits"][:SHOW_COMMITS])
-        extra = len(r["commits"]) - SHOW_COMMITS
+            f'[`{x["label"]}`]({x["url"]} "{x["title"].replace(chr(34), chr(39))[:120]}")'
+            for x in r["items"][:SHOW_COMMITS])
+        extra = len(r["items"]) - SHOW_COMMITS
         if extra > 0:
-            links += f" [+{extra} more](https://github.com/{name}/commits?author={USER})"
+            links += f" [+{extra} more](https://github.com/{name}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged)"
         rows.append(f'| [**{name}**](https://github.com/{name}) | '
                     f'<img src="{raw}/stars-{name.replace("/", "__")}.svg" alt="{short(r["stars"])} stars"/> | {links} |')
     return "\n".join(rows)
@@ -469,7 +492,7 @@ def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "dist"
     os.makedirs(out, exist_ok=True)
     gh, lc, up = fetch_github(), fetch_leetcode(), fetch_upstream()
-    gh["metrics"] = [(k, sum(len(r["commits"]) for r in up.values()) if v is None else v) for k, v in gh["metrics"]]
+    gh["metrics"] = [(k, sum(len(r["items"]) for r in up.values()) if v is None else v) for k, v in gh["metrics"]]
     cards = {
         "stats.svg": stats_svg(gh["metrics"]),
         "streak.svg": streak_svg(gh["days"]),
