@@ -268,7 +268,7 @@ def upstream_md(repos):
         if extra > 0:
             links += f" [+{extra} more](https://github.com/{name}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged)"
         rows.append(f'| [**{name}**](https://github.com/{name}) | '
-                    f'<img src="{raw}/stars-{name.replace("/", "__")}.svg" alt="{short(r["stars"])} stars"/> | {links} |')
+                    f'<img src="{raw}/stars-{name.replace("/", "__")}.svg" alt="stars"/> | {links} |')
     return "\n".join(rows)
 
 
