@@ -3,9 +3,11 @@
 <img src="assets/theme/header.svg" width="100%" alt="Soumyadeep Biswas · Machine Learning Engineer @ Qualcomm"/>
 
 <a href="https://linkedin.com/in/imsoumya18"><img src="assets/badges/linkedin.svg" alt="LinkedIn"/></a>
+<a href="https://x.com/imsoumya18_"><img src="assets/badges/link-x.svg" alt="X"/></a>
 <a href="mailto:soumyadeep184@gmail.com"><img src="assets/badges/link-email.svg" alt="Email"/></a>
 <a href="https://huggingface.co/imsoumya18"><img src="assets/badges/link-hugging-face.svg" alt="Hugging Face"/></a>
 <a href="https://instagram.com/b_soumya4"><img src="assets/badges/link-instagram.svg" alt="Instagram"/></a>
+<a href="https://facebook.com/imsoumya18"><img src="assets/badges/link-facebook.svg" alt="Facebook"/></a>
 <a href="https://drive.google.com/drive/folders/13TK5rRevTDf68PE0dT3lXg0O_8U1gcjA?usp=drive_link"><img src="assets/badges/link-r-sum.svg" alt="Résumé"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=imsoumya18&label=VISITORS&color=34D399&style=for-the-badge&labelColor=161B22" alt="profile views"/>
