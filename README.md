@@ -8,7 +8,7 @@
 <a href="https://huggingface.co/imsoumya18"><img src="assets/badges/link-hugging-face.svg" alt="Hugging Face"/></a>
 <a href="https://instagram.com/b_soumya4"><img src="assets/badges/link-instagram.svg" alt="Instagram"/></a>
 <a href="https://facebook.com/imsoumya18"><img src="assets/badges/link-facebook.svg" alt="Facebook"/></a>
-<a href="https://drive.google.com/file/d/1PU9ZdXpH5INcrmVol5bP-_VBilxzSaPG/view?usp=sharing"><img src="assets/badges/link-r-sum.svg" alt="Résumé"/></a>
+<a href="https://drive.google.com/file/d/1PU9ZdXpH5INcrmVol5bP-_VBilxzSaPG/view"><img src="assets/badges/link-r-sum.svg" alt="Résumé"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=imsoumya18&label=VISITORS&color=34D399&style=for-the-badge&labelColor=161B22" alt="profile views"/>
 
