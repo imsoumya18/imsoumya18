@@ -207,9 +207,10 @@ def rest(path):
 def fetch_upstream():
     """USER's contributions that landed in other people's repos, one list per repo.
 
-    Merged PRs are listed as PRs. A commit authored by USER on the default branch is
-    listed on its own only when no merged PR of USER's covers it: that is work a
-    maintainer cherry-picked or rebased in and then closed the PR (shown as "closed").
+    Merged PRs are listed as PRs. A commit on the default branch is listed on its own
+    only when no merged PR of USER's covers it: either USER authored it (a maintainer
+    cherry-picked it and closed the PR) or it credits USER as co-author (a maintainer
+    carried the work in their own PR).
     Repos are found from every PR USER has opened elsewhere, open or closed.
     """
     items, page = [], 1
@@ -243,14 +244,24 @@ def fetch_upstream():
             commits = rest(f"repos/{name}/commits?author={USER}&sha={info['default_branch']}&per_page=100")
         except urllib.error.HTTPError:
             continue
-        for c in commits:
+        # Commits where a maintainer carried USER's work in their own PR and credited
+        # USER with a Co-authored-by trailer. Commit search covers the default branch only.
+        try:
+            found = rest(f"search/commits?q=repo:{name}+co-authored-by+{USER}&per_page=100")["items"]
+        except urllib.error.HTTPError:
+            found = []
+        coauthored = [c for c in found
+                      if f"co-authored-by: {USER.lower()} " in c["commit"]["message"].lower()]
+        seen = {c["sha"] for c in commits}
+        for c, note in [(c, "landed as a commit; PR closed") for c in commits] + \
+                       [(c, "co-authored; maintainer carried the PR") for c in coauthored if c["sha"] not in seen]:
             prs = rest(f"repos/{name}/commits/{c['sha']}/pulls")
             if any(p["user"]["login"].lower() == USER.lower() and p.get("merged_at") for p in prs):
                 continue  # already listed as a merged PR
             r = repos.setdefault(name, {"stars": info["stargazers_count"], "items": []})
             r["items"].append({"kind": "commit", "label": c["sha"][:7], "url": c["html_url"],
                                "date": c["commit"]["author"]["date"][:10],
-                               "title": c["commit"]["message"].split("\n")[0] + " (landed as a commit; PR closed)"})
+                               "title": f"[{note}] " + c["commit"]["message"].split("\n")[0]})
 
     for r in repos.values():
         r["items"].sort(key=lambda x: x["date"], reverse=True)
