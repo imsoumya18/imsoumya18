@@ -18,7 +18,6 @@ from xml.sax.saxutils import escape
 USER = "imsoumya18"
 LEETCODE_USER = "imsoumya18"
 README = "README.md"
-SHOW_COMMITS = 8  # newest merged PRs / landed commits listed per repo; the rest go behind a "+N more" link
 PINS = ["frameseek", "audio_deepfake_detector", "upsc_bot", "claude-usage-bar", "E-commerce_FAQ", "offcard"]
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -274,10 +273,7 @@ def upstream_md(repos):
     for name, r in repos.items():
         links = " ".join(
             f'[`{x["label"]}`]({x["url"]} "{x["title"].replace(chr(34), chr(39))[:120]}")'
-            for x in r["items"][:SHOW_COMMITS])
-        extra = len(r["items"]) - SHOW_COMMITS
-        if extra > 0:
-            links += f" [+{extra} more](https://github.com/{name}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged)"
+            for x in r["items"])
         rows.append(f'| [**{name}**](https://github.com/{name}) | '
                     f'<img src="{raw}/stars-{name.replace("/", "__")}.svg" alt="stars"/> | {links} |')
     return "\n".join(rows)
